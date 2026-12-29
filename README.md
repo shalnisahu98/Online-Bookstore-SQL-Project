@@ -1,5 +1,6 @@
 # Online-Bookstore-SQL-Project
 📚 Online Bookstore Management System | SQL Project
+
 📌 Project Overview
 
 The Online Bookstore Management System is a MySQL-based database project designed to manage bookstore operations, including book inventory, customer information, order tracking, and sales analysis.
@@ -86,27 +87,49 @@ NULL Handling: COALESCE()
 The project answers the following business questions using SQL queries:
 
 Basic SQL Analysis
+
 Retrieve all books belonging to the Fiction genre.
+
 Find books published after 1950.
+
 List customers from Canada.
+
 Retrieve orders placed in November 2023.
+
 Calculate the total stock of available books.
+
 Find the most expensive book.
+
 Identify orders containing more than one book.
+
 Retrieve orders with a total amount exceeding $20.
+
 List all unique book genres.
+
 Find the book with the lowest stock.
+
 Calculate the total revenue generated from all orders.
+
 Advanced SQL Analysis
+
 Calculate the total number of books sold for each genre.
+
 Find the average price of books in the Fantasy genre.
+
 Identify customers who have placed at least two orders.
+
 Find the most frequently ordered book.
+
 Retrieve the top three most expensive Fantasy books.
+
 Calculate the total quantity of books sold by each author.
+
 Identify cities where customers placed orders exceeding $30.
+
 Find the customer who spent the most on orders.
+
 Calculate the remaining stock after fulfilling all orders.
+
 
 ⚙️ How to Run the Project
 
