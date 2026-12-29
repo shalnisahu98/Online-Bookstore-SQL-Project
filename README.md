@@ -14,54 +14,73 @@ Analyze total sales and revenue generated.
 Identify popular books, authors, and genres.
 Calculate remaining book stock after fulfilling orders.
 Generate insights to support business decisions.
+
 🗄️ Database Structure
 
-The database consists of three relational tables:
-
 Table Name	Description
-Books	Stores book details, including title, author, genre, publication year, price, and stock.
-Customers	Stores customer information, including name, email, phone, city, and country.
-Orders	Stores customer orders, book IDs, order dates, quantities, and total amounts.
-Entity Relationships
-Each customer can place multiple orders.
-Each book can appear in multiple orders.
-The Orders table connects the Books and Customers tables through foreign keys.
+Books --	Stores book details, including title, author, genre, publication year, price, and stock.
+Customers --	Stores customer information, including name, email, phone, city, and country.
+Orders	-- Stores customer orders, book IDs, order dates, quantities, and total amounts.
+
 🛠️ Technologies Used
 Technology	Purpose
 MySQL	Database management and SQL queries
 MySQL Workbench	SQL development and execution
 CSV	Dataset storage and data import
 GitHub	Project version control and documentation
+
 📂 Project Files
 text
 Online-Bookstore-SQL-Project/
+
 │
 ├── Online_Bookstore.sql
+
 ├── Books.csv
+
 ├── Customers.csv
+
 ├── Orders.csv
+
 └── README.md
 
+
 File Name	Description
-Online_Bookstore.sql	Database creation, table definitions, and SQL queries.
-Books.csv	Dataset containing book information.
-Customers.csv	Dataset containing customer information.
-Orders.csv	Dataset containing customer order information.
-README.md	Project documentation and execution instructions.
+
+Online_Bookstore.sql -- Database creation, table definitions, and SQL queries.
+
+Books.csv -- Dataset containing book information.
+
+Customers.csv --	Dataset containing customer information.
+
+Orders.csv	-- Dataset containing customer order information.
+
+README.md --	Project documentation and execution instructions.
+
 🔍 SQL Concepts Covered
 
 This project demonstrates the following SQL concepts:
 
 Database Operations: CREATE DATABASE, USE
+
 Table Creation: CREATE TABLE
+
 Constraints: Primary Keys and Foreign Keys
+
 Data Retrieval: SELECT, WHERE
+
 Sorting and Filtering: ORDER BY, LIMIT, BETWEEN
+
 Aggregate Functions: SUM(), AVG(), COUNT()
+
 Grouping: GROUP BY, HAVING
+
 Joins: INNER JOIN, LEFT JOIN
+
 Duplicate Removal: DISTINCT
+
 NULL Handling: COALESCE()
+
 📊 Business Questions & SQL Analysis
 
 The project answers the following business questions using SQL queries:
@@ -88,6 +107,7 @@ Calculate the total quantity of books sold by each author.
 Identify cities where customers placed orders exceeding $30.
 Find the customer who spent the most on orders.
 Calculate the remaining stock after fulfilling all orders.
+
 ⚙️ How to Run the Project
 
 Follow these steps to execute the project on your local system:
@@ -101,7 +121,7 @@ Step 2: Clone the Repository
 Open your terminal and execute:
 
 bash
-git clone 
+git clone https://github.com/shalnisahu98/Online-Bookstore-SQL-Project.git
 
 
 Step 3: Open the SQL File
